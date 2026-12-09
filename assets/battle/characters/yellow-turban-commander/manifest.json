@@ -1,0 +1,82 @@
+{
+ "characterId": "yellow-turban-commander",
+ "name": "黃巾頭領",
+ "status": "PASS",
+ "note": "依戰鬥母版獨立補繪，最終朝向已驗收",
+ "source": {
+  "type": "delivered"
+ },
+ "facing": {
+  "front": "down-left",
+  "back": "up-right"
+ },
+ "mirrorX": false,
+ "views": {
+  "front": {
+   "file": "front-idle.webp",
+   "size": [
+    660,
+    540
+   ],
+   "bounds": [
+    8,
+    8,
+    652,
+    532
+   ],
+   "bodyBounds": [
+    8,
+    72,
+    652,
+    532
+   ],
+   "groundAnchor": [
+    214.9,
+    531
+   ],
+   "headAnchor": [
+    326.7,
+    72
+   ],
+   "weaponAnchor": [
+    289.5,
+    8
+   ],
+   "bodyHeight": 459,
+   "sha256": "def4fa3975d22dd0"
+  }
+ },
+ "portrait": {
+  "file": "portrait.webp",
+  "from": "front",
+  "crop": [
+   171,
+   38,
+   483,
+   350
+  ]
+ },
+ "animations": {
+  "walk": {
+   "file": "front-walk.webp",
+   "frames": 6,
+   "fps": 10,
+   "view": "front",
+   "frameSize": [
+    691,
+    541
+   ],
+   "groundAnchor": [
+    219.6,
+    532.0
+   ]
+  },
+  "attack": null,
+  "skill": null,
+  "defend": null,
+  "hurt": null,
+  "defeat": null,
+  "recruit": null,
+  "victory": null
+ }
+}

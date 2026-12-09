@@ -1,0 +1,69 @@
+{
+ "characterId": "yellow-turban-archer",
+ "name": "黃巾弓手",
+ "status": "PASS",
+ "note": "依戰鬥母版獨立補繪，最終朝向已驗收",
+ "source": {
+  "type": "delivered"
+ },
+ "facing": {
+  "front": "down-left",
+  "back": "up-right"
+ },
+ "mirrorX": false,
+ "views": {
+  "front": {
+   "file": "front-idle.webp",
+   "size": [
+    463,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    455,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    22,
+    455,
+    504
+   ],
+   "groundAnchor": [
+    249.1,
+    503
+   ],
+   "headAnchor": [
+    275.5,
+    22
+   ],
+   "weaponAnchor": [
+    277.5,
+    8
+   ],
+   "bodyHeight": 481,
+   "sha256": "baa1dcd4b3ae4c73"
+  }
+ },
+ "portrait": {
+  "file": "portrait.webp",
+  "from": "front",
+  "crop": [
+   112,
+   -14,
+   439,
+   313
+  ]
+ },
+ "animations": {
+  "walk": null,
+  "attack": null,
+  "skill": null,
+  "defend": null,
+  "hurt": null,
+  "defeat": null,
+  "recruit": null,
+  "victory": null
+ }
+}

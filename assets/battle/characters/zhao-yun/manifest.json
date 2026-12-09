@@ -1,0 +1,102 @@
+{
+ "characterId": "zhao-yun",
+ "name": "趙雲",
+ "status": "PASS",
+ "note": "依戰鬥母版獨立補繪，最終朝向已驗收",
+ "source": {
+  "type": "delivered"
+ },
+ "facing": {
+  "front": "down-left",
+  "back": "up-right"
+ },
+ "mirrorX": false,
+ "views": {
+  "front": {
+   "file": "front-idle.webp",
+   "size": [
+    631,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    623,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    71,
+    623,
+    504
+   ],
+   "groundAnchor": [
+    275.8,
+    503
+   ],
+   "headAnchor": [
+    385.0,
+    71
+   ],
+   "weaponAnchor": [
+    397.0,
+    8
+   ],
+   "bodyHeight": 432,
+   "sha256": "b40618f1241fc575"
+  },
+  "back": {
+   "file": "back-idle.webp",
+   "size": [
+    561,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    553,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    47,
+    547,
+    504
+   ],
+   "groundAnchor": [
+    258.0,
+    503
+   ],
+   "headAnchor": [
+    253.8,
+    47
+   ],
+   "weaponAnchor": [
+    199.5,
+    8
+   ],
+   "bodyHeight": 456,
+   "sha256": "166f1be4aef0c1ba"
+  }
+ },
+ "portrait": {
+  "file": "portrait.webp",
+  "from": "front",
+  "crop": [
+   238,
+   39,
+   532,
+   333
+  ]
+ },
+ "animations": {
+  "walk": null,
+  "attack": null,
+  "skill": null,
+  "defend": null,
+  "hurt": null,
+  "defeat": null,
+  "recruit": null,
+  "victory": null
+ }
+}

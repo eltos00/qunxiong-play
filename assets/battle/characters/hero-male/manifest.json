@@ -1,0 +1,193 @@
+{
+ "characterId": "hero-male",
+ "name": "主角（男）",
+ "status": "PASS",
+ "note": "依戰鬥母版獨立補繪，最終朝向已驗收",
+ "source": {
+  "type": "delivered"
+ },
+ "facing": {
+  "front": "down-left",
+  "back": "up-right"
+ },
+ "mirrorX": false,
+ "views": {
+  "front": {
+   "file": "front-idle.webp",
+   "size": [
+    521,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    513,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    37,
+    513,
+    504
+   ],
+   "groundAnchor": [
+    257.2,
+    503
+   ],
+   "headAnchor": [
+    290.2,
+    37
+   ],
+   "weaponAnchor": [
+    291.5,
+    8
+   ],
+   "bodyHeight": 466,
+   "sha256": "38fadfd06479cffa"
+  },
+  "back": {
+   "file": "back-idle.webp",
+   "size": [
+    520,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    512,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    41,
+    512,
+    504
+   ],
+   "groundAnchor": [
+    227.1,
+    503
+   ],
+   "headAnchor": [
+    253.0,
+    41
+   ],
+   "weaponAnchor": [
+    230.0,
+    8
+   ],
+   "bodyHeight": 462,
+   "sha256": "5d9ca265586ee644"
+  }
+ },
+ "portrait": {
+  "file": "portrait.webp",
+  "from": "front",
+  "crop": [
+   132,
+   2,
+   449,
+   319
+  ]
+ },
+ "animations": {
+  "walk": {
+   "file": "back-walk.webp",
+   "frames": 6,
+   "fps": 10,
+   "view": "back",
+   "frameSize": [
+    528,
+    512
+   ],
+   "groundAnchor": [
+    234.7,
+    503.0
+   ]
+  },
+  "attack": {
+   "file": "back-attack.webp",
+   "frames": 6,
+   "fps": 12,
+   "view": "back",
+   "frameSize": [
+    551,
+    512
+   ],
+   "groundAnchor": [
+    244.0,
+    503.0
+   ]
+  },
+  "skill": {
+   "file": "skill.webp",
+   "frames": 8,
+   "fps": 14,
+   "view": "back",
+   "frameSize": [
+    529,
+    512
+   ],
+   "groundAnchor": [
+    236.0,
+    503.4
+   ]
+  },
+  "defend": {
+   "file": "defend.webp",
+   "frames": 4,
+   "fps": 10,
+   "view": "back",
+   "frameSize": [
+    521,
+    512
+   ],
+   "groundAnchor": [
+    228.4,
+    503.0
+   ]
+  },
+  "hurt": {
+   "file": "hurt.webp",
+   "frames": 3,
+   "fps": 12,
+   "view": "back",
+   "frameSize": [
+    520,
+    512
+   ],
+   "groundAnchor": [
+    227.1,
+    503.0
+   ]
+  },
+  "defeat": {
+   "file": "defeat.webp",
+   "frames": 5,
+   "fps": 10,
+   "view": "back",
+   "frameSize": [
+    541,
+    512
+   ],
+   "groundAnchor": [
+    242.3,
+    503.0
+   ]
+  },
+  "recruit": null,
+  "victory": {
+   "file": "victory.webp",
+   "frames": 6,
+   "fps": 10,
+   "view": "back",
+   "frameSize": [
+    522,
+    512
+   ],
+   "groundAnchor": [
+    229.2,
+    503.4
+   ]
+  }
+ }
+}

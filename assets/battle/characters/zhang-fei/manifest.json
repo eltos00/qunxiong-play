@@ -1,0 +1,128 @@
+{
+ "characterId": "zhang-fei",
+ "name": "張飛",
+ "status": "PASS",
+ "note": "依戰鬥母版獨立補繪，最終朝向已驗收",
+ "source": {
+  "type": "delivered"
+ },
+ "facing": {
+  "front": "down-left",
+  "back": "up-right"
+ },
+ "mirrorX": false,
+ "views": {
+  "front": {
+   "file": "front-idle.webp",
+   "size": [
+    708,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    700,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    95,
+    700,
+    504
+   ],
+   "groundAnchor": [
+    291.2,
+    503
+   ],
+   "headAnchor": [
+    460.1,
+    95
+   ],
+   "weaponAnchor": [
+    369.5,
+    8
+   ],
+   "bodyHeight": 408,
+   "sha256": "8d17b35e5990f4b4"
+  },
+  "back": {
+   "file": "back-idle.webp",
+   "size": [
+    690,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    682,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    66,
+    682,
+    504
+   ],
+   "groundAnchor": [
+    284.5,
+    503
+   ],
+   "headAnchor": [
+    271.5,
+    66
+   ],
+   "weaponAnchor": [
+    264.0,
+    8
+   ],
+   "bodyHeight": 437,
+   "sha256": "257ba3a4ba73b2d6"
+  }
+ },
+ "portrait": {
+  "file": "portrait.webp",
+  "from": "front",
+  "crop": [
+   322,
+   65,
+   599,
+   342
+  ]
+ },
+ "animations": {
+  "walk": {
+   "file": "back-walk.webp",
+   "frames": 6,
+   "fps": 10,
+   "view": "back",
+   "frameSize": [
+    694,
+    512
+   ],
+   "groundAnchor": [
+    284.5,
+    503.0
+   ]
+  },
+  "attack": {
+   "file": "back-attack.webp",
+   "frames": 6,
+   "fps": 12,
+   "view": "back",
+   "frameSize": [
+    741,
+    512
+   ],
+   "groundAnchor": [
+    312.8,
+    503.5
+   ]
+  },
+  "skill": null,
+  "defend": null,
+  "hurt": null,
+  "defeat": null,
+  "recruit": null,
+  "victory": null
+ }
+}

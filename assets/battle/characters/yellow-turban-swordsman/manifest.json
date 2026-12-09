@@ -1,0 +1,69 @@
+{
+ "characterId": "yellow-turban-swordsman",
+ "name": "黃巾刀兵",
+ "status": "PASS",
+ "note": "依戰鬥母版獨立補繪，最終朝向已驗收",
+ "source": {
+  "type": "delivered"
+ },
+ "facing": {
+  "front": "down-left",
+  "back": "up-right"
+ },
+ "mirrorX": false,
+ "views": {
+  "front": {
+   "file": "front-idle.webp",
+   "size": [
+    514,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    506,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    17,
+    506,
+    504
+   ],
+   "groundAnchor": [
+    276.0,
+    503
+   ],
+   "headAnchor": [
+    300.0,
+    17
+   ],
+   "weaponAnchor": [
+    301.0,
+    8
+   ],
+   "bodyHeight": 486,
+   "sha256": "e0346b71cab4e12b"
+  }
+ },
+ "portrait": {
+  "file": "portrait.webp",
+  "from": "front",
+  "crop": [
+   135,
+   -19,
+   465,
+   311
+  ]
+ },
+ "animations": {
+  "walk": null,
+  "attack": null,
+  "skill": null,
+  "defend": null,
+  "hurt": null,
+  "defeat": null,
+  "recruit": null,
+  "victory": null
+ }
+}

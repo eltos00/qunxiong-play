@@ -1,0 +1,96 @@
+{
+ "hero-male": {
+  "status": "PASS",
+  "views": [
+   "front",
+   "back"
+  ]
+ },
+ "hero-female": {
+  "status": "PASS",
+  "views": [
+   "front",
+   "back"
+  ]
+ },
+ "guan-yu": {
+  "status": "PASS",
+  "views": [
+   "front",
+   "back"
+  ]
+ },
+ "zhang-fei": {
+  "status": "PASS",
+  "views": [
+   "front",
+   "back"
+  ]
+ },
+ "zhao-yun": {
+  "status": "PASS",
+  "views": [
+   "front",
+   "back"
+  ]
+ },
+ "liu-bei": {
+  "status": "PASS",
+  "views": [
+   "front",
+   "back"
+  ]
+ },
+ "jian-yong": {
+  "status": "PASS",
+  "views": [
+   "front",
+   "back"
+  ]
+ },
+ "wanderer": {
+  "status": "PASS",
+  "views": [
+   "front",
+   "back"
+  ]
+ },
+ "militia": {
+  "status": "PASS",
+  "views": [
+   "front",
+   "back"
+  ]
+ },
+ "militia-female": {
+  "status": "PASS",
+  "views": [
+   "front",
+   "back"
+  ]
+ },
+ "yellow-turban-swordsman": {
+  "status": "PASS",
+  "views": [
+   "front"
+  ]
+ },
+ "yellow-turban-shieldman": {
+  "status": "PASS",
+  "views": [
+   "front"
+  ]
+ },
+ "yellow-turban-archer": {
+  "status": "PASS",
+  "views": [
+   "front"
+  ]
+ },
+ "yellow-turban-commander": {
+  "status": "PASS",
+  "views": [
+   "front"
+  ]
+ }
+}

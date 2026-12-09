@@ -1,0 +1,102 @@
+{
+ "characterId": "wanderer",
+ "name": "遊俠季衡",
+ "status": "PASS",
+ "note": "依戰鬥母版獨立補繪，最終朝向已驗收",
+ "source": {
+  "type": "delivered"
+ },
+ "facing": {
+  "front": "down-left",
+  "back": "up-right"
+ },
+ "mirrorX": false,
+ "views": {
+  "front": {
+   "file": "front-idle.webp",
+   "size": [
+    507,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    499,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    49,
+    499,
+    504
+   ],
+   "groundAnchor": [
+    208.1,
+    503
+   ],
+   "headAnchor": [
+    313.5,
+    49
+   ],
+   "weaponAnchor": [
+    313.5,
+    8
+   ],
+   "bodyHeight": 454,
+   "sha256": "03c0ddd8eb8185d5"
+  },
+  "back": {
+   "file": "back-idle.webp",
+   "size": [
+    531,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    523,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    52,
+    523,
+    504
+   ],
+   "groundAnchor": [
+    238.7,
+    503
+   ],
+   "headAnchor": [
+    183.3,
+    52
+   ],
+   "weaponAnchor": [
+    177.5,
+    8
+   ],
+   "bodyHeight": 451,
+   "sha256": "3dec0907cead573b"
+  }
+ },
+ "portrait": {
+  "file": "portrait.webp",
+  "from": "front",
+  "crop": [
+   159,
+   15,
+   468,
+   324
+  ]
+ },
+ "animations": {
+  "walk": null,
+  "attack": null,
+  "skill": null,
+  "defend": null,
+  "hurt": null,
+  "defeat": null,
+  "recruit": null,
+  "victory": null
+ }
+}

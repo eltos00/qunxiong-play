@@ -1,0 +1,69 @@
+{
+ "characterId": "yellow-turban-shieldman",
+ "name": "黃巾盾兵",
+ "status": "PASS",
+ "note": "依戰鬥母版獨立補繪，最終朝向已驗收",
+ "source": {
+  "type": "delivered"
+ },
+ "facing": {
+  "front": "down-left",
+  "back": "up-right"
+ },
+ "mirrorX": false,
+ "views": {
+  "front": {
+   "file": "front-idle.webp",
+   "size": [
+    502,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    494,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    19,
+    494,
+    504
+   ],
+   "groundAnchor": [
+    271.8,
+    503
+   ],
+   "headAnchor": [
+    280.5,
+    19
+   ],
+   "weaponAnchor": [
+    279.5,
+    8
+   ],
+   "bodyHeight": 484,
+   "sha256": "5b397fb62d4db4bc"
+  }
+ },
+ "portrait": {
+  "file": "portrait.webp",
+  "from": "front",
+  "crop": [
+   116,
+   -17,
+   445,
+   312
+  ]
+ },
+ "animations": {
+  "walk": null,
+  "attack": null,
+  "skill": null,
+  "defend": null,
+  "hurt": null,
+  "defeat": null,
+  "recruit": null,
+  "victory": null
+ }
+}

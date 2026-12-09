@@ -1,0 +1,102 @@
+{
+ "characterId": "militia",
+ "name": "鄉勇（通用）",
+ "status": "PASS",
+ "note": "依戰鬥母版獨立補繪，最終朝向已驗收",
+ "source": {
+  "type": "delivered"
+ },
+ "facing": {
+  "front": "down-left",
+  "back": "up-right"
+ },
+ "mirrorX": false,
+ "views": {
+  "front": {
+   "file": "front-idle.webp",
+   "size": [
+    441,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    433,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    48,
+    433,
+    504
+   ],
+   "groundAnchor": [
+    257.4,
+    503
+   ],
+   "headAnchor": [
+    319.0,
+    48
+   ],
+   "weaponAnchor": [
+    326.5,
+    8
+   ],
+   "bodyHeight": 455,
+   "sha256": "21b5f247958bc920"
+  },
+  "back": {
+   "file": "back-idle.webp",
+   "size": [
+    450,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    442,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    43,
+    442,
+    504
+   ],
+   "groundAnchor": [
+    160.5,
+    503
+   ],
+   "headAnchor": [
+    114.2,
+    43
+   ],
+   "weaponAnchor": [
+    107.0,
+    8
+   ],
+   "bodyHeight": 460,
+   "sha256": "de9d6c11d4ea484d"
+  }
+ },
+ "portrait": {
+  "file": "portrait.webp",
+  "from": "front",
+  "crop": [
+   164,
+   14,
+   473,
+   323
+  ]
+ },
+ "animations": {
+  "walk": null,
+  "attack": null,
+  "skill": null,
+  "defend": null,
+  "hurt": null,
+  "defeat": null,
+  "recruit": null,
+  "victory": null
+ }
+}

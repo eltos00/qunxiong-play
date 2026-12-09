@@ -1,0 +1,128 @@
+{
+ "characterId": "liu-bei",
+ "name": "劉備",
+ "status": "PASS",
+ "note": "依戰鬥母版獨立補繪，最終朝向已驗收",
+ "source": {
+  "type": "delivered"
+ },
+ "facing": {
+  "front": "down-left",
+  "back": "up-right"
+ },
+ "mirrorX": false,
+ "views": {
+  "front": {
+   "file": "front-idle.webp",
+   "size": [
+    536,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    528,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    75,
+    528,
+    504
+   ],
+   "groundAnchor": [
+    268.3,
+    503
+   ],
+   "headAnchor": [
+    284.0,
+    75
+   ],
+   "weaponAnchor": [
+    300.5,
+    8
+   ],
+   "bodyHeight": 428,
+   "sha256": "d9e738600b79d9bc"
+  },
+  "back": {
+   "file": "back-idle.webp",
+   "size": [
+    517,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    509,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    76,
+    509,
+    504
+   ],
+   "groundAnchor": [
+    248.4,
+    503
+   ],
+   "headAnchor": [
+    228.5,
+    76
+   ],
+   "weaponAnchor": [
+    211.0,
+    8
+   ],
+   "bodyHeight": 427,
+   "sha256": "6ba55ce2b236465b"
+  }
+ },
+ "portrait": {
+  "file": "portrait.webp",
+  "from": "front",
+  "crop": [
+   138,
+   43,
+   429,
+   334
+  ]
+ },
+ "animations": {
+  "walk": {
+   "file": "back-walk.webp",
+   "frames": 6,
+   "fps": 10,
+   "view": "back",
+   "frameSize": [
+    517,
+    516
+   ],
+   "groundAnchor": [
+    248.4,
+    507.0
+   ]
+  },
+  "attack": {
+   "file": "back-attack.webp",
+   "frames": 6,
+   "fps": 12,
+   "view": "back",
+   "frameSize": [
+    584,
+    514
+   ],
+   "groundAnchor": [
+    276.2,
+    505.2
+   ]
+  },
+  "skill": null,
+  "defend": null,
+  "hurt": null,
+  "defeat": null,
+  "recruit": null,
+  "victory": null
+ }
+}

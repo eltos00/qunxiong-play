@@ -1,0 +1,102 @@
+{
+ "characterId": "militia-female",
+ "name": "女眷（通用）",
+ "status": "PASS",
+ "note": "依戰鬥母版獨立補繪，最終朝向已驗收",
+ "source": {
+  "type": "delivered"
+ },
+ "facing": {
+  "front": "down-left",
+  "back": "up-right"
+ },
+ "mirrorX": false,
+ "views": {
+  "front": {
+   "file": "front-idle.webp",
+   "size": [
+    422,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    414,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    29,
+    414,
+    504
+   ],
+   "groundAnchor": [
+    200.2,
+    503
+   ],
+   "headAnchor": [
+    286.5,
+    29
+   ],
+   "weaponAnchor": [
+    294.0,
+    8
+   ],
+   "bodyHeight": 474,
+   "sha256": "872df14136accc13"
+  },
+  "back": {
+   "file": "back-idle.webp",
+   "size": [
+    453,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    445,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    29,
+    445,
+    504
+   ],
+   "groundAnchor": [
+    193.4,
+    503
+   ],
+   "headAnchor": [
+    134.5,
+    29
+   ],
+   "weaponAnchor": [
+    146.5,
+    8
+   ],
+   "bodyHeight": 474,
+   "sha256": "8321b5b094b0fdb0"
+  }
+ },
+ "portrait": {
+  "file": "portrait.webp",
+  "from": "front",
+  "crop": [
+   126,
+   -6,
+   448,
+   316
+  ]
+ },
+ "animations": {
+  "walk": null,
+  "attack": null,
+  "skill": null,
+  "defend": null,
+  "hurt": null,
+  "defeat": null,
+  "recruit": null,
+  "victory": null
+ }
+}

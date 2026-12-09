@@ -1,0 +1,154 @@
+{
+ "characterId": "guan-yu",
+ "name": "關羽",
+ "status": "PASS",
+ "note": "依戰鬥母版獨立補繪，最終朝向已驗收",
+ "source": {
+  "type": "delivered"
+ },
+ "facing": {
+  "front": "down-left",
+  "back": "up-right"
+ },
+ "mirrorX": false,
+ "views": {
+  "front": {
+   "file": "front-idle.webp",
+   "size": [
+    585,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    577,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    78,
+    577,
+    504
+   ],
+   "groundAnchor": [
+    198.0,
+    503
+   ],
+   "headAnchor": [
+    342.5,
+    78
+   ],
+   "weaponAnchor": [
+    369.0,
+    8
+   ],
+   "bodyHeight": 425,
+   "sha256": "87434c23e09f2b3d"
+  },
+  "back": {
+   "file": "back-idle.webp",
+   "size": [
+    566,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    558,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    48,
+    558,
+    504
+   ],
+   "groundAnchor": [
+    252.3,
+    503
+   ],
+   "headAnchor": [
+    263.5,
+    48
+   ],
+   "weaponAnchor": [
+    533.5,
+    8
+   ],
+   "bodyHeight": 455,
+   "sha256": "e723081daa99ebe4"
+  }
+ },
+ "portrait": {
+  "file": "portrait.webp",
+  "from": "front",
+  "crop": [
+   198,
+   46,
+   487,
+   335
+  ]
+ },
+ "animations": {
+  "walk": {
+   "file": "back-walk.webp",
+   "frames": 6,
+   "fps": 10,
+   "view": "back",
+   "frameSize": [
+    569,
+    512
+   ],
+   "groundAnchor": [
+    254.9,
+    503.0
+   ]
+  },
+  "attack": {
+   "file": "back-attack.webp",
+   "frames": 6,
+   "fps": 12,
+   "view": "back",
+   "frameSize": [
+    575,
+    512
+   ],
+   "groundAnchor": [
+    260.1,
+    503.4
+   ]
+  },
+  "skill": {
+   "file": "skill.webp",
+   "frames": 8,
+   "fps": 14,
+   "view": "back",
+   "frameSize": [
+    571,
+    519
+   ],
+   "groundAnchor": [
+    257.5,
+    509.9
+   ]
+  },
+  "defend": {
+   "file": "defend.webp",
+   "frames": 4,
+   "fps": 10,
+   "view": "back",
+   "frameSize": [
+    567,
+    512
+   ],
+   "groundAnchor": [
+    253.6,
+    503.0
+   ]
+  },
+  "hurt": null,
+  "defeat": null,
+  "recruit": null,
+  "victory": null
+ }
+}
