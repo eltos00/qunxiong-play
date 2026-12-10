@@ -146,9 +146,48 @@
     503.0
    ]
   },
-  "hurt": null,
-  "defeat": null,
+  "hurt": {
+   "file": "hurt.webp",
+   "frames": 3,
+   "fps": 12,
+   "view": "back",
+   "frameSize": [
+    571,
+    512
+   ],
+   "groundAnchor": [
+    257.1,
+    503.0
+   ]
+  },
+  "defeat": {
+   "file": "defeat.webp",
+   "frames": 5,
+   "fps": 10,
+   "view": "back",
+   "frameSize": [
+    570,
+    518
+   ],
+   "groundAnchor": [
+    255.8,
+    503.0
+   ]
+  },
   "recruit": null,
-  "victory": null
+  "victory": {
+   "file": "victory.webp",
+   "frames": 6,
+   "fps": 10,
+   "view": "back",
+   "frameSize": [
+    574,
+    525
+   ],
+   "groundAnchor": [
+    259.2,
+    506.5
+   ]
+  }
  }
 }

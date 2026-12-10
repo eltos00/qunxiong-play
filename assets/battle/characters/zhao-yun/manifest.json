@@ -90,11 +90,50 @@
   ]
  },
  "animations": {
-  "walk": null,
-  "attack": null,
+  "walk": {
+   "file": "back-walk.webp",
+   "frames": 6,
+   "fps": 10,
+   "view": "back",
+   "frameSize": [
+    579,
+    512
+   ],
+   "groundAnchor": [
+    273.8,
+    503.0
+   ]
+  },
+  "attack": {
+   "file": "back-attack.webp",
+   "frames": 6,
+   "fps": 12,
+   "view": "back",
+   "frameSize": [
+    717,
+    513
+   ],
+   "groundAnchor": [
+    332.1,
+    504.5
+   ]
+  },
   "skill": null,
   "defend": null,
-  "hurt": null,
+  "hurt": {
+   "file": "hurt.webp",
+   "frames": 3,
+   "fps": 12,
+   "view": "back",
+   "frameSize": [
+    598,
+    512
+   ],
+   "groundAnchor": [
+    269.4,
+    503.0
+   ]
+  },
   "defeat": null,
   "recruit": null,
   "victory": null

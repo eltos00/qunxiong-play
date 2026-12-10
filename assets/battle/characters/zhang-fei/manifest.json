@@ -118,11 +118,76 @@
     503.5
    ]
   },
-  "skill": null,
-  "defend": null,
-  "hurt": null,
-  "defeat": null,
+  "skill": {
+   "file": "skill.webp",
+   "frames": 8,
+   "fps": 14,
+   "view": "back",
+   "frameSize": [
+    711,
+    522
+   ],
+   "groundAnchor": [
+    299.4,
+    509.5
+   ]
+  },
+  "defend": {
+   "file": "defend.webp",
+   "frames": 4,
+   "fps": 10,
+   "view": "back",
+   "frameSize": [
+    690,
+    512
+   ],
+   "groundAnchor": [
+    284.5,
+    503.0
+   ]
+  },
+  "hurt": {
+   "file": "hurt.webp",
+   "frames": 3,
+   "fps": 12,
+   "view": "back",
+   "frameSize": [
+    693,
+    512
+   ],
+   "groundAnchor": [
+    284.5,
+    503.0
+   ]
+  },
+  "defeat": {
+   "file": "defeat.webp",
+   "frames": 5,
+   "fps": 10,
+   "view": "back",
+   "frameSize": [
+    711,
+    512
+   ],
+   "groundAnchor": [
+    291.9,
+    503.0
+   ]
+  },
   "recruit": null,
-  "victory": null
+  "victory": {
+   "file": "victory.webp",
+   "frames": 6,
+   "fps": 10,
+   "view": "back",
+   "frameSize": [
+    692,
+    516
+   ],
+   "groundAnchor": [
+    286.5,
+    507.5
+   ]
+  }
  }
 }

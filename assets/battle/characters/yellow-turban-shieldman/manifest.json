@@ -58,7 +58,20 @@
  },
  "animations": {
   "walk": null,
-  "attack": null,
+  "attack": {
+   "file": "front-attack.webp",
+   "frames": 6,
+   "fps": 12,
+   "view": "front",
+   "frameSize": [
+    556,
+    512
+   ],
+   "groundAnchor": [
+    282.7,
+    503.4
+   ]
+  },
   "skill": null,
   "defend": null,
   "hurt": null,
