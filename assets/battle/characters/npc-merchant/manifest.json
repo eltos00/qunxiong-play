@@ -1,0 +1,65 @@
+{
+ "characterId": "npc-merchant",
+ "name": "市集商販",
+ "status": "PASS",
+ "note": "第一批補件：城鎮 NPC（只有正面）",
+ "artOf": null,
+ "source": {
+  "type": "delivered"
+ },
+ "facing": {
+  "front": "down-left",
+  "back": "up-right"
+ },
+ "mirrorX": false,
+ "views": {
+  "front": {
+   "file": "front-idle.webp",
+   "size": [
+    338,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    330,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    31,
+    330,
+    504
+   ],
+   "groundAnchor": [
+    161.2,
+    503
+   ],
+   "headAnchor": [
+    193.5,
+    31
+   ],
+   "weaponAnchor": [
+    186.5,
+    8
+   ],
+   "bodyHeight": 472,
+   "sha256": "369fa565a785ed02"
+  }
+ },
+ "portrait": {
+  "file": "portrait.webp",
+  "from": "delivered"
+ },
+ "animations": {
+  "walk": null,
+  "attack": null,
+  "skill": null,
+  "defend": null,
+  "hurt": null,
+  "defeat": null,
+  "recruit": null,
+  "victory": null
+ },
+ "states": {}
+}

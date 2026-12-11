@@ -1,0 +1,98 @@
+{
+ "characterId": "look-commoner-m",
+ "name": "布衣青年",
+ "status": "PASS",
+ "note": "第一批補件：創角外貌",
+ "artOf": null,
+ "source": {
+  "type": "delivered"
+ },
+ "facing": {
+  "front": "down-left",
+  "back": "up-right"
+ },
+ "mirrorX": false,
+ "views": {
+  "front": {
+   "file": "front-idle.webp",
+   "size": [
+    427,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    419,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    43,
+    419,
+    504
+   ],
+   "groundAnchor": [
+    235.8,
+    503
+   ],
+   "headAnchor": [
+    268.7,
+    43
+   ],
+   "weaponAnchor": [
+    278.0,
+    8
+   ],
+   "bodyHeight": 460,
+   "sha256": "cff479915caff1e6"
+  },
+  "back": {
+   "file": "back-idle.webp",
+   "size": [
+    442,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    434,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    38,
+    434,
+    504
+   ],
+   "groundAnchor": [
+    193.2,
+    503
+   ],
+   "headAnchor": [
+    170.9,
+    38
+   ],
+   "weaponAnchor": [
+    151.5,
+    8
+   ],
+   "bodyHeight": 465,
+   "sha256": "7104058a6591cbe1"
+  }
+ },
+ "portrait": {
+  "file": "portrait.webp",
+  "from": "delivered"
+ },
+ "animations": {
+  "walk": null,
+  "attack": null,
+  "skill": null,
+  "defend": null,
+  "hurt": null,
+  "defeat": null,
+  "recruit": null,
+  "victory": null
+ },
+ "states": {}
+}

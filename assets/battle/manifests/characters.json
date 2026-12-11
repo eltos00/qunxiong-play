@@ -92,5 +92,86 @@
   "views": [
    "front"
   ]
+ },
+ "look-commoner-m": {
+  "status": "PASS",
+  "views": [
+   "front",
+   "back"
+  ]
+ },
+ "look-traveler-m": {
+  "status": "PASS",
+  "views": [
+   "front",
+   "back"
+  ]
+ },
+ "look-commoner-f": {
+  "status": "PASS",
+  "views": [
+   "front",
+   "back"
+  ]
+ },
+ "npc-innkeeper": {
+  "status": "PASS",
+  "views": [
+   "front"
+  ]
+ },
+ "npc-merchant": {
+  "status": "PASS",
+  "views": [
+   "front"
+  ]
+ },
+ "npc-recruit-officer": {
+  "status": "PASS",
+  "views": [
+   "front"
+  ]
+ },
+ "npc-blacksmith": {
+  "status": "PASS",
+  "views": [
+   "front"
+  ]
+ },
+ "npc-physician": {
+  "status": "PASS",
+  "views": [
+   "front"
+  ]
+ },
+ "npc-elder-refugee": {
+  "status": "PASS",
+  "views": [
+   "front"
+  ]
+ },
+ "npc-civilian-male": {
+  "status": "PASS",
+  "views": [
+   "front"
+  ]
+ },
+ "npc-civilian-female": {
+  "status": "PASS",
+  "views": [
+   "front"
+  ]
+ },
+ "npc-soldier": {
+  "status": "PASS",
+  "views": [
+   "front"
+  ]
+ },
+ "npc-bandit": {
+  "status": "PASS",
+  "views": [
+   "front"
+  ]
  }
 }

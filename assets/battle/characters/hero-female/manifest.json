@@ -3,6 +3,7 @@
  "name": "主角（女）",
  "status": "PASS",
  "note": "依戰鬥母版獨立補繪，最終朝向已驗收",
+ "artOf": null,
  "source": {
   "type": "delivered"
  },
@@ -189,5 +190,6 @@
     505.1
    ]
   }
- }
+ },
+ "states": {}
 }

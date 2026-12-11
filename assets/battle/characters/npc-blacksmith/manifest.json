@@ -1,0 +1,65 @@
+{
+ "characterId": "npc-blacksmith",
+ "name": "鐵匠",
+ "status": "PASS",
+ "note": "第一批補件：城鎮 NPC（只有正面）",
+ "artOf": null,
+ "source": {
+  "type": "delivered"
+ },
+ "facing": {
+  "front": "down-left",
+  "back": "up-right"
+ },
+ "mirrorX": false,
+ "views": {
+  "front": {
+   "file": "front-idle.webp",
+   "size": [
+    331,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    323,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    52,
+    323,
+    504
+   ],
+   "groundAnchor": [
+    165.9,
+    503
+   ],
+   "headAnchor": [
+    209.8,
+    52
+   ],
+   "weaponAnchor": [
+    207.0,
+    8
+   ],
+   "bodyHeight": 451,
+   "sha256": "47a670377d23fcf5"
+  }
+ },
+ "portrait": {
+  "file": "portrait.webp",
+  "from": "delivered"
+ },
+ "animations": {
+  "walk": null,
+  "attack": null,
+  "skill": null,
+  "defend": null,
+  "hurt": null,
+  "defeat": null,
+  "recruit": null,
+  "victory": null
+ },
+ "states": {}
+}

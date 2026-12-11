@@ -1,0 +1,98 @@
+{
+ "characterId": "look-commoner-f",
+ "name": "布衣女子",
+ "status": "PASS",
+ "note": "第一批補件：創角外貌",
+ "artOf": null,
+ "source": {
+  "type": "delivered"
+ },
+ "facing": {
+  "front": "down-left",
+  "back": "up-right"
+ },
+ "mirrorX": false,
+ "views": {
+  "front": {
+   "file": "front-idle.webp",
+   "size": [
+    439,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    431,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    21,
+    431,
+    504
+   ],
+   "groundAnchor": [
+    224.1,
+    503
+   ],
+   "headAnchor": [
+    274.5,
+    21
+   ],
+   "weaponAnchor": [
+    279.5,
+    8
+   ],
+   "bodyHeight": 482,
+   "sha256": "b722d6e589fe6d54"
+  },
+  "back": {
+   "file": "back-idle.webp",
+   "size": [
+    440,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    432,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    18,
+    432,
+    504
+   ],
+   "groundAnchor": [
+    173.5,
+    503
+   ],
+   "headAnchor": [
+    152.5,
+    18
+   ],
+   "weaponAnchor": [
+    144.0,
+    8
+   ],
+   "bodyHeight": 485,
+   "sha256": "5024d86cb337716c"
+  }
+ },
+ "portrait": {
+  "file": "portrait.webp",
+  "from": "delivered"
+ },
+ "animations": {
+  "walk": null,
+  "attack": null,
+  "skill": null,
+  "defend": null,
+  "hurt": null,
+  "defeat": null,
+  "recruit": null,
+  "victory": null
+ },
+ "states": {}
+}

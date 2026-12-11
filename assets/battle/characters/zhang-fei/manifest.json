@@ -3,6 +3,7 @@
  "name": "張飛",
  "status": "PASS",
  "note": "依戰鬥母版獨立補繪，最終朝向已驗收",
+ "artOf": null,
  "source": {
   "type": "delivered"
  },
@@ -81,13 +82,7 @@
  },
  "portrait": {
   "file": "portrait.webp",
-  "from": "front",
-  "crop": [
-   322,
-   65,
-   599,
-   342
-  ]
+  "from": "delivered"
  },
  "animations": {
   "walk": {
@@ -189,5 +184,6 @@
     507.5
    ]
   }
- }
+ },
+ "states": {}
 }

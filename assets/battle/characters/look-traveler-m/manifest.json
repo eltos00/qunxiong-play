@@ -1,0 +1,98 @@
+{
+ "characterId": "look-traveler-m",
+ "name": "遠行客",
+ "status": "PASS",
+ "note": "第一批補件：創角外貌",
+ "artOf": null,
+ "source": {
+  "type": "delivered"
+ },
+ "facing": {
+  "front": "down-left",
+  "back": "up-right"
+ },
+ "mirrorX": false,
+ "views": {
+  "front": {
+   "file": "front-idle.webp",
+   "size": [
+    482,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    474,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    60,
+    474,
+    504
+   ],
+   "groundAnchor": [
+    257.2,
+    503
+   ],
+   "headAnchor": [
+    301.7,
+    60
+   ],
+   "weaponAnchor": [
+    347.5,
+    8
+   ],
+   "bodyHeight": 443,
+   "sha256": "a194220c84da7105"
+  },
+  "back": {
+   "file": "back-idle.webp",
+   "size": [
+    465,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    457,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    42,
+    457,
+    504
+   ],
+   "groundAnchor": [
+    208.2,
+    503
+   ],
+   "headAnchor": [
+    182.0,
+    42
+   ],
+   "weaponAnchor": [
+    155.0,
+    8
+   ],
+   "bodyHeight": 461,
+   "sha256": "bdac066099b6ad35"
+  }
+ },
+ "portrait": {
+  "file": "portrait.webp",
+  "from": "delivered"
+ },
+ "animations": {
+  "walk": null,
+  "attack": null,
+  "skill": null,
+  "defend": null,
+  "hurt": null,
+  "defeat": null,
+  "recruit": null,
+  "victory": null
+ },
+ "states": {}
+}

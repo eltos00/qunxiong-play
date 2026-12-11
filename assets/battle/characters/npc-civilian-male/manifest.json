@@ -1,0 +1,65 @@
+{
+ "characterId": "npc-civilian-male",
+ "name": "涿郡里民",
+ "status": "PASS",
+ "note": "第一批補件：城鎮 NPC（只有正面）",
+ "artOf": null,
+ "source": {
+  "type": "delivered"
+ },
+ "facing": {
+  "front": "down-left",
+  "back": "up-right"
+ },
+ "mirrorX": false,
+ "views": {
+  "front": {
+   "file": "front-idle.webp",
+   "size": [
+    307,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    299,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    38,
+    299,
+    504
+   ],
+   "groundAnchor": [
+    130.7,
+    503
+   ],
+   "headAnchor": [
+    183.5,
+    38
+   ],
+   "weaponAnchor": [
+    194.5,
+    8
+   ],
+   "bodyHeight": 465,
+   "sha256": "31a1c9de527cc943"
+  }
+ },
+ "portrait": {
+  "file": "portrait.webp",
+  "from": "delivered"
+ },
+ "animations": {
+  "walk": null,
+  "attack": null,
+  "skill": null,
+  "defend": null,
+  "hurt": null,
+  "defeat": null,
+  "recruit": null,
+  "victory": null
+ },
+ "states": {}
+}

@@ -1,0 +1,65 @@
+{
+ "characterId": "npc-soldier",
+ "name": "漢軍士兵",
+ "status": "PASS",
+ "note": "第一批補件：城鎮 NPC（只有正面）",
+ "artOf": null,
+ "source": {
+  "type": "delivered"
+ },
+ "facing": {
+  "front": "down-left",
+  "back": "up-right"
+ },
+ "mirrorX": false,
+ "views": {
+  "front": {
+   "file": "front-idle.webp",
+   "size": [
+    368,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    360,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    39,
+    360,
+    504
+   ],
+   "groundAnchor": [
+    194.7,
+    503
+   ],
+   "headAnchor": [
+    193.5,
+    39
+   ],
+   "weaponAnchor": [
+    197.0,
+    8
+   ],
+   "bodyHeight": 464,
+   "sha256": "239aef8c5498b3c9"
+  }
+ },
+ "portrait": {
+  "file": "portrait.webp",
+  "from": "delivered"
+ },
+ "animations": {
+  "walk": null,
+  "attack": null,
+  "skill": null,
+  "defend": null,
+  "hurt": null,
+  "defeat": null,
+  "recruit": null,
+  "victory": null
+ },
+ "states": {}
+}

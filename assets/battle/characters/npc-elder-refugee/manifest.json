@@ -1,0 +1,65 @@
+{
+ "characterId": "npc-elder-refugee",
+ "name": "流民長者",
+ "status": "PASS",
+ "note": "第一批補件：城鎮 NPC（只有正面）",
+ "artOf": null,
+ "source": {
+  "type": "delivered"
+ },
+ "facing": {
+  "front": "down-left",
+  "back": "up-right"
+ },
+ "mirrorX": false,
+ "views": {
+  "front": {
+   "file": "front-idle.webp",
+   "size": [
+    315,
+    512
+   ],
+   "bounds": [
+    8,
+    8,
+    307,
+    504
+   ],
+   "bodyBounds": [
+    8,
+    43,
+    307,
+    504
+   ],
+   "groundAnchor": [
+    125.7,
+    503
+   ],
+   "headAnchor": [
+    197.5,
+    43
+   ],
+   "weaponAnchor": [
+    194.5,
+    8
+   ],
+   "bodyHeight": 460,
+   "sha256": "f0ea598b70834f72"
+  }
+ },
+ "portrait": {
+  "file": "portrait.webp",
+  "from": "delivered"
+ },
+ "animations": {
+  "walk": null,
+  "attack": null,
+  "skill": null,
+  "defend": null,
+  "hurt": null,
+  "defeat": null,
+  "recruit": null,
+  "victory": null
+ },
+ "states": {}
+}
