@@ -11,6 +11,8 @@ self.addEventListener('fetch', event => {
   const url = new URL(event.request.url)
   if (event.request.method !== 'GET' || url.origin !== self.location.origin) return
   if (!url.pathname.startsWith(scope + 'art/') && !url.pathname.startsWith(scope + 'assets/') && !url.pathname.startsWith(scope + 'icons/')) return
+  // 背景音樂以 Range 分段串流：交給瀏覽器直接處理，不經快取（避免 Safari 無法播放）
+  if (event.request.headers.has('range') || url.pathname.startsWith(scope + 'assets/audio/')) return
   event.respondWith(caches.open(cacheName).then(async cache => {
     const cached = await cache.match(event.request)
     if (cached) return cached
